@@ -10,8 +10,7 @@ Three parts, three terms; [`LICENSE`](LICENSE) has the detail.
 
 - **Code and scripts:** the [Apache License 2.0](LICENSES/Apache-2.0.txt), with a [`NOTICE`](NOTICE)
   for Innovenso BV.
-- **Prose** (the contributing guide, the security policy, the templates, the profile, this
-  README): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attributed to "Innovenso BV,
+- **Prose:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attributed to "Innovenso BV,
   Taihei Framework". The code of conduct is adapted from the
   [Contributor Covenant](https://www.contributor-covenant.org) 2.1 and keeps its CC BY 4.0 licence
   and attribution.
