@@ -1,0 +1,42 @@
+Licensing of taiheiframework/.github
+
+Copyright 2026 Innovenso BV, except where a file says otherwise.
+
+This repository holds three kinds of material under three different terms.
+
+1. Code and scripts: Apache License 2.0
+
+   Any code or script in this repository is licensed under the Apache
+   License, Version 2.0. The full text is in LICENSES/Apache-2.0.txt and at
+   https://www.apache.org/licenses/LICENSE-2.0. The attribution notice is
+   in NOTICE.
+
+2. Prose: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+   The written text is licensed under CC BY 4.0: the contributing guide
+   (CONTRIBUTING.md), the security policy (SECURITY.md), the issue and pull
+   request templates (ISSUE_TEMPLATE/, PULL_REQUEST_TEMPLATE.md), the
+   organisation profile (profile/README.md), README.md and CLAUDE.md. The
+   licence is at https://creativecommons.org/licenses/by/4.0/ and its full
+   legal code at https://creativecommons.org/licenses/by/4.0/legalcode.
+   Attribute it to "Innovenso BV, Taihei Framework".
+
+   A file adapted from a source with its own licence keeps that licence
+   and its attribution. The code of conduct (CODE_OF_CONDUCT.md) is
+   adapted from the Contributor Covenant, version 2.1, which is itself
+   licensed under CC BY 4.0; its attribution is at the end of that file.
+
+3. The brand: all rights reserved
+
+   The contents of brand/ (the Mitsu crest, the logo, avatar and icon
+   files and their descriptions), the crest wherever it appears, and the
+   names "Taihei" and "Taihei Framework" are the marks of Innovenso BV.
+   All rights are reserved. They are excluded from both licences above:
+   neither licence grants any right to use them.
+
+Fonts
+
+   This repository contains no font files. The typefaces brand/README.md
+   names (Playfair Display, Montserrat and Shippori Mincho) are not
+   distributed here; each is published by its authors under the SIL Open
+   Font License 1.1 (https://openfontlicense.org).

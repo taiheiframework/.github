@@ -46,5 +46,5 @@ peace).
 - Never stretch, rotate, outline or recolour the crest outside the palette above; never put it on
   a busy photograph.
 - Below 24 px use `favicon-16`, the simplified crest.
-- The crest is Innovenso BV's mark for the Taihei Framework. The code is Apache 2.0; the crest is not
-  part of that licence.
+- The crest is Innovenso BV's mark for the Taihei Framework. Everything in `brand/` is all rights
+  reserved and excluded from the repository's Apache 2.0 and CC BY 4.0 licences; see `LICENSE`.
