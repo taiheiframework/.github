@@ -1,4 +1,4 @@
-<p><img src="https://raw.githubusercontent.com/taiheiframework/.github/main/brand/taihei-framework-crest.svg" width="96" alt="The Taihei Framework crest: three interlocking rings in a ring"></p>
+<p><img src="https://raw.githubusercontent.com/taiheiframework/.github/main/brand/taihei-framework-crest.svg" width="96" alt="The Taihei Framework crest: three interlocking rings in an open, brushed ensō"></p>
 
 ## Taihei Framework
 

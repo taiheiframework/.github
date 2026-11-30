@@ -1,8 +1,17 @@
 # Taihei Framework brand
 
-The crest is **Mitsu** (三つ), three interlocking rings inside a ring, drawn in the tradition of
-Edo-period family crests (*kamon*). Three rings that share one centre: the libraries of the family,
-linked to one another, around a common core. The teal dot is where all three meet.
+The crest is **Mitsu** (三つ), three interlocking rings inside an open, brushed ensō, drawn in the
+tradition of Edo-period family crests (*kamon*). Three rings that share one centre: the libraries
+of the family, linked to one another, around a common core. The teal dot is where all three meet.
+
+## Source
+
+These files are copies. The one source of the crest is `design/generate.py` in
+[taiheiframework/website](https://github.com/taiheiframework/website), with `design/render-icons.sh`
+for the PNG and ICO files; `design/README.md` there says how to run them. They write every file
+below to the website's `assets/brand/`. To change the crest, change the generator there; to refresh
+the copies here, copy `assets/brand/` from the website's `main` as it is, byte for byte, and change
+nothing in these files by hand.
 
 ## Files
 
@@ -13,8 +22,8 @@ linked to one another, around a common core. The teal dot is where all three mee
 | `taihei-framework-crest-mono.svg` | One colour, for print, stamps and embossing |
 | `taihei-framework-crest-1024.png` | The crest as a large PNG, transparent |
 | `avatar.svg`, `avatar.png` | Square, on cream, 512 px: GitHub, Maven Central, social profiles |
-| `favicon.svg` | Browser icon; switches to cream in dark mode |
-| `favicon-16.svg`, `favicon-16.png` | The 16 px icon, simplified: three heavy rings, no outer ring, no dot |
+| `favicon.svg` | Browser icon, simplified: the ensō and the teal dot; follows the light or dark colour scheme |
+| `favicon-16.svg`, `favicon-16.png` | The simplified icon in its light colours, 16 px |
 | `favicon-32.png`, `favicon.ico` | Browser icon (the .ico holds 16, 32 and 48 px) |
 | `apple-touch-icon.svg`, `apple-touch-icon.png` | iOS home screen, 180 px on cream |
 
