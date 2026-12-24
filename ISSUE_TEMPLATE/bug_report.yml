@@ -6,7 +6,7 @@ body:
     id: library
     attributes:
       label: Library and version
-      placeholder: dev.taihei::taihei-tsuji:5.0.2
+      placeholder: dev.taihei::taihei-tsuji:5.0.4
     validations:
       required: true
   - type: dropdown

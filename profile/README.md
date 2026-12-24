@@ -13,7 +13,7 @@ there, under the Apache License 2.0:
 
 | Library | What it does | Last version on Maven Central |
 |---|---|---|
-| [Tsuji](https://taihei.dev/tsuji/) | Languages, typed messages, translations and formatting | 5.0.2; as [i18n](https://taihei.dev/i18n/), its name before 5.0.0, 4.0.2 |
+| [Tsuji](https://taihei.dev/tsuji/) | Languages, typed messages, translations and formatting | 5.0.4; as [i18n](https://taihei.dev/i18n/), its name before 5.0.0, 4.0.4 |
 | [Mihon](https://central.sonatype.com/artifact/dev.taihei/taihei-mihon_3) | Fake data for tests, seed data and mock-ups | 5.0.0; as [lorem](https://taihei.dev/lorem/), its name before 5.0.0, 4.0.3 |
 
 More on [taihei.dev](https://taihei.dev), or write to [hello@taihei.dev](mailto:hello@taihei.dev).
