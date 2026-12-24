@@ -7,10 +7,11 @@ of the family, linked to one another, around a common core. The teal dot is wher
 ## Source
 
 These files are copies. The one source of the crest is `design/generate.py` in the repository of
-[taihei.dev](https://taihei.dev), with `design/render-icons.sh` for the PNG and ICO files; `design/README.md` there says how to run them. They write every file
-below to the website's `assets/brand/`. To change the crest, change the generator there; to refresh
-the copies here, copy `assets/brand/` from the website's `main` as it is, byte for byte, and change
-nothing in these files by hand.
+[taihei.dev](https://taihei.dev), with `design/render-icons.sh` for the PNG and ICO files;
+`design/README.md` there says how to run them. They write every file below to the website's
+`assets/brand/`. To change the crest, change the generator there; to refresh the copies here, copy
+`assets/brand/` from the website's `main` as it is, byte for byte, and change nothing in these files
+by hand.
 
 ## Files
 

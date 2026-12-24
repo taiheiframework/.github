@@ -12,21 +12,20 @@ you can, a minimal reproduction.
 
 - We acknowledge your report within five working days.
 - We investigate, keep you informed, and agree on a disclosure date with you.
-- We release a fix for every supported version line before the details become public. Where we
-  publish the details, we credit you unless you prefer otherwise.
+- We release a fix for every supported version line and publish an advisory before the details
+  become public. We credit you in the advisory unless you prefer otherwise.
 
 ## Supported versions
 
-On Maven Central, two version lines can still receive a security fix:
+The latest major version of each library receives security fixes. When a new major version is
+released, the previous major version receives security fixes for 12 months after the new one
+ships, unless the library's README says otherwise.
+
+New versions are not published openly, security fixes included. Two version lines are the exception
+and can still receive a security fix on Maven Central:
 
 - `taihei-i18n` 4.x, for 12 months after the release of Taihei Tsuji 5.0.0;
 - `taihei-lorem` 4.x, for 12 months after the release of Taihei Mihon 5.0.0.
-
-Nothing else new is published there, so neither is a fix for Taihei Tsuji 5.0.x.
-
-Of the versions that are not published openly, the latest major version of each library receives
-security fixes. When a new major version is released, the previous major version receives security
-fixes for 12 months after the new one ships, unless the library's README says otherwise.
 
 ## Verifying a version from Maven Central
 
