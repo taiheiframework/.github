@@ -5,8 +5,8 @@ New versions are not published openly; earlier versions of two libraries are on 
 
 ## Bugs and questions
 
-- **You use a version from Maven Central**: write to hello@taihei.dev.
-- **You have access to the library's repository**: open an issue there.
+- **Questions**, and **bugs in a version from Maven Central**: write to hello@taihei.dev.
+- **Bugs and ideas, with access to the library's repository**: open an issue there.
 - **Security problems**: never open an issue. See [SECURITY.md](SECURITY.md).
 
 For a bug, give a minimal reproduction: the library and version, the Scala version, the platform

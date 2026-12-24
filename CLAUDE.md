@@ -18,6 +18,6 @@ page. `brand/` holds the crest and brand files.
 - The profile says nothing about the family that taihei.dev does not say.
 - A change here changes every repository that relies on these defaults, so word it for all of them.
 - There is no build: no `make validate`. The merge gate is a `taihei-reviewer` run with `kiss`,
-  `fp` and `opensource`.
+  `fp` and `docs`.
 - Work is tracked in Jira project TAIHEI; commits are `TAIHEI-12: subject` with a body that
   explains the change to a reader without access to the ticket.

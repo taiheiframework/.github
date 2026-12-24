@@ -22,9 +22,11 @@ On Maven Central, two version lines can still receive a security fix:
 - `taihei-i18n` 4.x, for 12 months after the release of Taihei Tsuji 5.0.0;
 - `taihei-lorem` 4.x, for 12 months after the release of Taihei Mihon 5.0.0.
 
-Nothing else new is published there. Of the versions that are not published openly, the latest major
-version of each library receives security fixes; the library's README names any earlier version line
-that still does.
+Nothing else new is published there, so neither is a fix for Taihei Tsuji 5.0.x.
+
+Of the versions that are not published openly, the latest major version of each library receives
+security fixes. When a new major version is released, the previous major version receives security
+fixes for 12 months after the new one ships, unless the library's README says otherwise.
 
 ## Verifying a version from Maven Central
 
