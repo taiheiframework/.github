@@ -1,31 +1,27 @@
 # Security policy
 
+**For now, we work only on the private versions of the Taihei Framework libraries. The versions on
+Maven Central stay available as they are and receive no updates, security fixes included.**
+
 ## Reporting a vulnerability
 
-Please report security problems privately to **security@taihei.dev**. Do not open an issue, pull
-request or discussion.
+Please report security problems privately to **security@taihei.dev**, also when they are in a
+version on Maven Central. Do not open an issue, pull request or discussion.
 
 Include the library and version, a description of the problem and how it can be exploited, and, if
 you can, a minimal reproduction.
 
 ## What happens next
 
-- We acknowledge your report within five working days.
-- We investigate, keep you informed, and agree on a disclosure date with you.
-- We release a fix for every supported version line and publish an advisory before the details
-  become public. We credit you in the advisory unless you prefer otherwise.
+- We read your report and answer it within five working days.
+- We investigate the problem and tell you what we find.
+- If it affects a supported version, we release a fix for that version line.
 
 ## Supported versions
 
-The latest major version of each library receives security fixes. When a new major version is
-released, the previous major version receives security fixes for 12 months after the new one
-ships, unless the library's README says otherwise.
-
-New versions are not published openly, security fixes included. Two version lines are the exception
-and can still receive a security fix on Maven Central:
-
-- `taihei-i18n` 4.x, for 12 months after the release of Taihei Tsuji 5.0.0;
-- `taihei-lorem` 4.x, for 12 months after the release of Taihei Mihon 5.0.0.
+Only private versions are supported. The latest major version of each library receives security
+fixes. When a new major version is released, the previous major version receives security fixes for
+12 months after the new one ships, unless the library's README says otherwise.
 
 ## Verifying a version from Maven Central
 

@@ -1,7 +1,8 @@
 # Contributing to the Taihei Framework
 
 The Taihei Framework is a private family of Scala 3 libraries, made and maintained by Innovenso BV.
-New versions are not published openly; earlier versions of two libraries are on Maven Central.
+New versions are not published openly; earlier versions of two libraries are on Maven Central and,
+for now, receive no updates.
 
 ## Bugs and questions
 
