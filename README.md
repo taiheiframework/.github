@@ -1,8 +1,10 @@
 # taiheiframework/.github
 
-The Taihei Framework organisation's community health files. GitHub uses them for every repository in
-the organisation that has none of its own: the code of conduct, the contributing guide, the security
-policy, the issue and pull request templates, and the organisation's profile (`profile/README.md`).
+The Taihei Framework organisation's community health files: the code of conduct, the contributing
+guide, the security policy, the issue and pull request templates, and the organisation's profile
+(`profile/README.md`). While this repository is public, GitHub shows the profile on the
+organisation's page and uses the other files for every repository in the organisation that has none
+of its own.
 
 ## Licence
 
